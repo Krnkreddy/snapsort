@@ -1,0 +1,6 @@
+*.onnx binary
+*.wasm binary
+*.woff2 binary
+*.png binary
+docs/vendor/* linguist-vendored
+*.ipynb linguist-documentation
