@@ -1,0 +1,20 @@
+{
+ "ann": {
+  "file": "ann.onnx",
+  "mb": 1.58,
+  "original_mb": 1.58,
+  "test_acc": 0.527
+ },
+ "cnn": {
+  "file": "cnn.onnx",
+  "mb": 1.16,
+  "original_mb": 1.16,
+  "test_acc": 0.8679
+ },
+ "resnet18": {
+  "file": "resnet18.onnx",
+  "mb": 11.33,
+  "original_mb": 44.74,
+  "test_acc": 0.9404
+ }
+}

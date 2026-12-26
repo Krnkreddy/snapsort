@@ -1,0 +1,63 @@
+Model ann | 394,634 parameters | 2 CPU threads
+Train 45,000 | Validation 5,000 | 15 epochs x 352 steps
+  epoch 1 step 100/352 loss 1.928 7287 img/s
+  epoch 1 step 200/352 loss 1.874 6771 img/s
+  epoch 1 step 300/352 loss 1.703 7082 img/s
+Epoch  1/15 | train loss 1.8273 acc 0.3592 | val loss 1.6482 acc 0.4244 | 6s
+  epoch 2 step 100/352 loss 1.517 7039 img/s
+  epoch 2 step 200/352 loss 1.620 7212 img/s
+  epoch 2 step 300/352 loss 1.669 6933 img/s
+Epoch  2/15 | train loss 1.5929 acc 0.4426 | val loss 1.5663 acc 0.4538 | 7s
+  epoch 3 step 100/352 loss 1.682 7435 img/s
+  epoch 3 step 200/352 loss 1.561 7232 img/s
+  epoch 3 step 300/352 loss 1.453 7153 img/s
+Epoch  3/15 | train loss 1.5066 acc 0.4757 | val loss 1.5358 acc 0.4626 | 6s
+  epoch 4 step 100/352 loss 1.389 6994 img/s
+  epoch 4 step 200/352 loss 1.443 7074 img/s
+  epoch 4 step 300/352 loss 1.396 7227 img/s
+Epoch  4/15 | train loss 1.4308 acc 0.5027 | val loss 1.4713 acc 0.4828 | 6s
+  epoch 5 step 100/352 loss 1.432 7800 img/s
+  epoch 5 step 200/352 loss 1.244 7572 img/s
+  epoch 5 step 300/352 loss 1.276 7586 img/s
+Epoch  5/15 | train loss 1.3468 acc 0.5326 | val loss 1.4329 acc 0.5080 | 6s
+  epoch 6 step 100/352 loss 1.242 4915 img/s
+  epoch 6 step 200/352 loss 1.264 4961 img/s
+  epoch 6 step 300/352 loss 1.368 4810 img/s
+Epoch  6/15 | train loss 1.2839 acc 0.5531 | val loss 1.4558 acc 0.4936 | 10s
+  epoch 7 step 100/352 loss 1.216 4367 img/s
+  epoch 7 step 200/352 loss 1.182 4283 img/s
+  epoch 7 step 300/352 loss 1.090 4329 img/s
+Epoch  7/15 | train loss 1.2245 acc 0.5748 | val loss 1.4420 acc 0.5054 | 10s
+  epoch 8 step 100/352 loss 1.165 4693 img/s
+  epoch 8 step 200/352 loss 1.172 4678 img/s
+  epoch 8 step 300/352 loss 1.309 4821 img/s
+Epoch  8/15 | train loss 1.1656 acc 0.5952 | val loss 1.4204 acc 0.5156 | 10s
+  epoch 9 step 100/352 loss 0.925 5076 img/s
+  epoch 9 step 200/352 loss 1.118 4868 img/s
+  epoch 9 step 300/352 loss 1.119 4646 img/s
+Epoch  9/15 | train loss 1.1074 acc 0.6171 | val loss 1.3974 acc 0.5248 | 10s
+  epoch 10 step 100/352 loss 0.997 5047 img/s
+  epoch 10 step 200/352 loss 1.013 5147 img/s
+  epoch 10 step 300/352 loss 1.226 4993 img/s
+Epoch 10/15 | train loss 1.0423 acc 0.6411 | val loss 1.3975 acc 0.5214 | 9s
+  epoch 11 step 100/352 loss 0.992 5092 img/s
+  epoch 11 step 200/352 loss 1.116 5342 img/s
+  epoch 11 step 300/352 loss 1.082 5274 img/s
+Epoch 11/15 | train loss 0.9891 acc 0.6606 | val loss 1.3827 acc 0.5258 | 9s
+  epoch 12 step 100/352 loss 0.931 4852 img/s
+  epoch 12 step 200/352 loss 0.939 5148 img/s
+  epoch 12 step 300/352 loss 1.087 4842 img/s
+Epoch 12/15 | train loss 0.9355 acc 0.6808 | val loss 1.3820 acc 0.5304 | 9s
+  epoch 13 step 100/352 loss 0.693 4352 img/s
+  epoch 13 step 200/352 loss 0.859 4670 img/s
+  epoch 13 step 300/352 loss 0.876 4359 img/s
+Epoch 13/15 | train loss 0.8946 acc 0.6978 | val loss 1.3678 acc 0.5322 | 12s
+  epoch 14 step 100/352 loss 0.973 4519 img/s
+  epoch 14 step 200/352 loss 0.853 4213 img/s
+  epoch 14 step 300/352 loss 0.960 3884 img/s
+Epoch 14/15 | train loss 0.8667 acc 0.7111 | val loss 1.3577 acc 0.5388 | 12s
+  epoch 15 step 100/352 loss 1.108 3887 img/s
+  epoch 15 step 200/352 loss 0.819 3964 img/s
+  epoch 15 step 300/352 loss 0.774 4205 img/s
+Epoch 15/15 | train loss 0.8517 acc 0.7172 | val loss 1.3570 acc 0.5368 | 12s
+Best validation accuracy: 0.5388

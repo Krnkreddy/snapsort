@@ -1,0 +1,67 @@
+Model resnet18 | 11,181,642 parameters | AMD Radeon(TM) RX 6500M
+Train 45,000 | Validation 5,000 | 8 epochs x 704 steps
+  epoch 1 step 100/704 loss 0.634 321 img/s
+  epoch 1 step 200/704 loss 0.273 331 img/s
+  epoch 1 step 300/704 loss 0.365 335 img/s
+  epoch 1 step 400/704 loss 0.380 336 img/s
+  epoch 1 step 500/704 loss 0.533 337 img/s
+  epoch 1 step 600/704 loss 0.459 338 img/s
+  epoch 1 step 700/704 loss 0.602 339 img/s
+Epoch  1/8 | train loss 0.5597 acc 0.8105 | val loss 0.6582 acc 0.7928 | 136s
+  epoch 2 step 100/704 loss 0.426 342 img/s
+  epoch 2 step 200/704 loss 0.345 343 img/s
+  epoch 2 step 300/704 loss 0.451 343 img/s
+  epoch 2 step 400/704 loss 0.819 343 img/s
+  epoch 2 step 500/704 loss 0.439 343 img/s
+  epoch 2 step 600/704 loss 0.279 343 img/s
+  epoch 2 step 700/704 loss 0.358 342 img/s
+Epoch  2/8 | train loss 0.4267 acc 0.8611 | val loss 0.5004 acc 0.8500 | 134s
+  epoch 3 step 100/704 loss 0.198 346 img/s
+  epoch 3 step 200/704 loss 0.492 348 img/s
+  epoch 3 step 300/704 loss 0.251 348 img/s
+  epoch 3 step 400/704 loss 0.296 349 img/s
+  epoch 3 step 500/704 loss 0.227 345 img/s
+  epoch 3 step 600/704 loss 0.180 338 img/s
+  epoch 3 step 700/704 loss 0.319 331 img/s
+Epoch  3/8 | train loss 0.3222 acc 0.8926 | val loss 0.4156 acc 0.8694 | 139s
+  epoch 4 step 100/704 loss 0.138 307 img/s
+  epoch 4 step 200/704 loss 0.438 307 img/s
+  epoch 4 step 300/704 loss 0.628 303 img/s
+  epoch 4 step 400/704 loss 0.096 307 img/s
+  epoch 4 step 500/704 loss 0.163 302 img/s
+  epoch 4 step 600/704 loss 0.193 302 img/s
+  epoch 4 step 700/704 loss 0.320 301 img/s
+Epoch  4/8 | train loss 0.2533 acc 0.9142 | val loss 0.2182 acc 0.9258 | 152s
+  epoch 5 step 100/704 loss 0.107 291 img/s
+  epoch 5 step 200/704 loss 0.238 291 img/s
+  epoch 5 step 300/704 loss 0.198 298 img/s
+  epoch 5 step 400/704 loss 0.270 297 img/s
+  epoch 5 step 500/704 loss 0.165 297 img/s
+  epoch 5 step 600/704 loss 0.134 301 img/s
+  epoch 5 step 700/704 loss 0.225 303 img/s
+Epoch  5/8 | train loss 0.2024 acc 0.9308 | val loss 0.2087 acc 0.9288 | 152s
+  epoch 6 step 100/704 loss 0.209 290 img/s
+  epoch 6 step 200/704 loss 0.362 303 img/s
+  epoch 6 step 300/704 loss 0.134 309 img/s
+  epoch 6 step 400/704 loss 0.249 305 img/s
+  epoch 6 step 500/704 loss 0.141 308 img/s
+  epoch 6 step 600/704 loss 0.085 310 img/s
+  epoch 6 step 700/704 loss 0.137 308 img/s
+Epoch  6/8 | train loss 0.1482 acc 0.9487 | val loss 0.1756 acc 0.9406 | 150s
+  epoch 7 step 100/704 loss 0.049 290 img/s
+  epoch 7 step 200/704 loss 0.092 306 img/s
+  epoch 7 step 300/704 loss 0.140 293 img/s
+  epoch 7 step 400/704 loss 0.082 300 img/s
+  epoch 7 step 500/704 loss 0.065 304 img/s
+  epoch 7 step 600/704 loss 0.046 303 img/s
+  epoch 7 step 700/704 loss 0.093 302 img/s
+Epoch  7/8 | train loss 0.0911 acc 0.9687 | val loss 0.1394 acc 0.9546 | 152s
+  epoch 8 step 100/704 loss 0.033 291 img/s
+  epoch 8 step 200/704 loss 0.075 286 img/s
+  epoch 8 step 300/704 loss 0.039 297 img/s
+  epoch 8 step 400/704 loss 0.011 297 img/s
+  epoch 8 step 500/704 loss 0.108 302 img/s
+  epoch 8 step 600/704 loss 0.039 301 img/s
+  epoch 8 step 700/704 loss 0.026 300 img/s
+Epoch  8/8 | train loss 0.0553 acc 0.9816 | val loss 0.1428 acc 0.9536 | 153s
+Best validation accuracy: 0.9546
